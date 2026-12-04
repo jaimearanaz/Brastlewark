@@ -16,7 +16,7 @@ final actor PersistentCharactersCache: CharactersCacheProtocol {
         set { UserDefaults.standard.set(newValue, forKey: "characters_cache_timestamp") }
     }
 
-    init?(cacheValidityInSeconds: TimeInterval = 10, modelContainer: ModelContainer? = nil) {
+    init?(cacheValidityInSeconds: TimeInterval = 120, modelContainer: ModelContainer? = nil) {
         self.cacheValidity = cacheValidityInSeconds
         let container: ModelContainer
         if let modelContainer = modelContainer {
