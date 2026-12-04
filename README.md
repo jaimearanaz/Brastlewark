@@ -461,10 +461,10 @@ The Brastlewark app uses the following third-party libraries through Swift Packa
 - [SnapshotTesting](https://github.com/pointfreeco/swift-snapshot-testing): provides snapshot-based UI testing.
 - [SwiftLint](https://github.com/realm/SwiftLint): enforces Swift style and coding conventions.
 
-## About me 🙋♂
+## About me 🙋
 
 **Jaime Aranaz**  
-*Freelance Senior iOS developer*  
+*Senior iOS Engineer*  
 jaime.aranaz@gmail.com  
 📍 Madrid, Spain  
 
