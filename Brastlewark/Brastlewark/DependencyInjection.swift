@@ -5,7 +5,7 @@ import Swinject
 
 @MainActor
 public enum DIContainer {
-    private static let dataSource: DataModule.Source = .local
+    private static let dataSource: DataModule.Source = .remote
 
     public static let shared: Container = {
         let container = Container()
